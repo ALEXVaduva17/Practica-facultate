@@ -41,16 +41,16 @@ S-a obținut o aplicație web funcțională, robustă și rapidă, care demonstr
 
 ### Pagina Principală (Home Page)
 Aici este prezentată pagina de landing a platformei, oferind utilizatorilor informații generale și opțiuni rapide de navigare.
-![Pagina Principală](link_catre_poza_1.png)
+![Pagina Principală](imagini/landing_page.png)
 
 ### Panoul de Autentificare / Înregistrare
 Formularul prin care utilizatorii își pot crea conturi și se pot autentifica în platformă.
-![Panoul de Autentificare](link_catre_poza_2.png)
+![Panoul de Autentificare](imagini/login_screen.png)
 
 ### Lista de Pacienți / Dashboard
 Ecran care demonstrează modul în care datele sunt extrase din baza de date și afișate sub formă de tabel sau listă.
-![Lista de Pacienți](link_catre_poza_3.png)
+![Lista de Pacienți](imagini/gestionare_programari_pacienti_adminview.png)
 
 ### Formular Adăugare Date
 Exemplu de validare și inserare a datelor (ex: adăugare pacient nou) folosind un formular creat în platformă.
-![Formular Adăugare](link_catre_poza_4.png)
+![Formular Adăugare](imagini/programare_userview.png)
