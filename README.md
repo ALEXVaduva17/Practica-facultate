@@ -1,10 +1,10 @@
-# Paw-Spital - Proiect de Practică
+# Sistem de Management Spitalicesc - Proiect de Practică
 
 ## 1. Descrierea Temei și Motivația
-**Tema:** Platformă web pentru managementul unei clinici veterinare (Paw-Spital).
+**Tema:** Platformă web pentru managementul unui spital.
 
 **De ce am ales această temă?**
-Am ales această temă din dorința de a eficientiza activitățile zilnice dintr-o clinică veterinară, facilitând gestionarea programărilor, a pacienților (animale) și a proprietarilor acestora. Într-un mediu în care timpul este esențial, o platformă digitală centralizată ajută la reducerea erorilor umane, optimizează fluxul de lucru al medicilor și îmbunătățește interacțiunea cu clienții.
+Am ales această temă din dorința de a eficientiza activitățile zilnice dintr-un spital, facilitând gestionarea programărilor, a pacienților și a personalului medical. Într-un mediu în care timpul este esențial, o platformă digitală centralizată ajută la reducerea erorilor umane, optimizează fluxul de lucru al medicilor și îmbunătățește interacțiunea cu pacienții.
 
 ## 2. Modul de Implementare, Tehnologii și Medii de Dezvoltare
 **Arhitectură:** Aplicația respectă arhitectura MVC (Model-View-Controller), oferind o separare clară între logica de business, accesul la date și interfața utilizatorului.
@@ -20,7 +20,7 @@ Am ales această temă din dorința de a eficientiza activitățile zilnice dint
 
 ## 3. Modul de Funcționare, Rezultate și Contribuții
 **Mod de Funcționare:**
-Aplicația permite utilizatorilor (medici veterinari, staff sau clienți) să interacționeze cu sistemul în funcție de rolul și permisiunile pe care le au. Printre funcționalitățile principale se numără:
+Aplicația permite utilizatorilor (medici, staff administrativ sau pacienți) să interacționeze cu sistemul în funcție de rolul și permisiunile pe care le au. Printre funcționalitățile principale se numără:
 *   Înregistrarea și autentificarea securizată a utilizatorilor.
 *   Gestionarea pacienților (vizualizare, adăugare, editare, ștergere fișe medicale).
 *   Programarea consultațiilor și urmărirea istoricului medical.
@@ -30,14 +30,11 @@ S-a obținut o aplicație web funcțională, robustă și rapidă, care demonstr
 
 **Contribuții Personale:**
 *   Proiectarea și crearea modelelor de date în Entity Framework.
-*   Implementarea Controllerelor pentru gestionarea principalelor entități din clinică.
+*   Implementarea Controllerelor pentru gestionarea principalelor entități din spital.
 *   Dezvoltarea interfețelor de utilizator (View-uri Razor) pentru vizualizarea și editarea datelor.
 *   Configurarea bazei de date și integrarea sistemului de autentificare.
 
 ## 4. Capturi de Ecran (Screenshots)
-
-> [!NOTE]
-> *Mai jos sunt placeholder-urile pentru capturi de ecran. Adăugați pozele în folderul proiectului și înlocuiți calea din paranteze (ex: `imagini/homepage.png`) cu denumirea reală a pozei.*
 
 ### Pagina Principală (Home Page)
 Aici este prezentată pagina de landing a platformei, oferind utilizatorilor informații generale și opțiuni rapide de navigare.
